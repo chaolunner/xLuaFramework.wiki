@@ -133,5 +133,16 @@ How to do a Content Update
 
   [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_content_update_group.png]]
 
-- Final you need to did a `Build For Content Update` (developer want users know what they are doing rather then did a magic, so you need to do the  `Prepare For Content Update` and `Build For Content Update` two steps for the content update) eg:
+- You need to did a `Build For Content Update` (developer want users know what they are doing rather then do a magic, so you need to do the  `Prepare For Content Update` and `Build For Content Update` two steps for the content update) eg:
+
   [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_build_for_content_update.png]]
+
+- Selected the `addressables_content_state.bin` again eg:
+
+  [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_content_state.png]]
+
+- A new Content Update Bundle file will be created eg:
+
+  **Note: you can't destroy old content update bundles**
+
+  [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_content_update_bundle.png]]
