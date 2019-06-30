@@ -71,9 +71,11 @@ Before we start, you need to know the basics about [Addressable Asset System](ht
 
   Thirdly, you need to add same assets to your group and build a player content eg:
 
-  [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_build_player_content]]
+  [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_build_player_content.png]]
 
   Finaly, run in the editor and test, here is the simplest test code:
+
+  **Note: The assets in the Resources folder are not working properly**
 
   ```
   Addressables.GetDownloadSizeAsync("default").Completed += op =>
