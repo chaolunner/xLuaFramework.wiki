@@ -24,7 +24,14 @@ Requires Unity 2018.3 or later.
 
   [[https://github.com/chaolunner/LuaFramework/wiki/images/addressable_asset_management.png]]
 
-<a id="ID_Content_Update_Workflow">Content update workflow</a>
+Local Data in StreamingAssets
+---
+
+Addressables needs some files at runtime to know how and what to load. Those files are generated when you build Addressables data, and wind up in the StreamingAssets folder. This is a special folder in Unity that causes all files in that folder to be included in the build. When you build content, we do not immediately put files into this folder. Instead they are staged in the Library. When you build the player, we copy the requried files over, do the build, then delete them. This is done so that a user can build data for multiple platforms, but only get the relevant data included in their build.
+
+In addition to the Addressables specific data, any groups that build their data for local use will also use the Library platform-specific staging location. To make sure this works, your build path should be set to a profile variable that starts with `[UnityEngine.AddressableAssets.Addressables.BuildPath]` and the load path should start with `{UnityEngine.AddressableAssets.Addressables.RuntimePath}`.
+
+Content update workflow
 ---
 
 Before we start, you need to know the basics about [Addressable Assets development](https://docs.unity3d.com/Packages/com.unity.addressables@1.1/manual/AddressableAssetsDevelopmentCycle.html)
