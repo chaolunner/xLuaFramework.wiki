@@ -1,4 +1,4 @@
-Welcome to the LuaFramework wiki!
+Welcome to the xLuaFramework wiki!
 
 - [Addressable Asset System](https://github.com/chaolunner/LuaFramework/wiki/Addressable)
 
